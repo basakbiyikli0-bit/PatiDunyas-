@@ -1,0 +1,137 @@
+:root {
+    --cream: #fff8ee;
+    --peach: #ffad79;
+    --orange: #ed7b45;
+    --mint: #bfe3d1;
+    --dark: #3d4542;
+    --footer: #34433f;
+}
+
+body {
+    color: var(--dark);
+    background: #fffdf9;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar { background: rgba(255, 248, 238, .96); backdrop-filter: blur(8px); }
+.always-visible-navbar > .container { flex-wrap: wrap; }
+.always-visible-navbar .navbar-brand { flex: 0 0 100%; }
+.always-visible-navbar .navbar-collapse { flex-basis: 100%; min-width: 0; }
+.always-visible-navbar .navbar-nav { flex-wrap: wrap; width: 100%; margin-left: 0 !important; justify-content: flex-start; }
+.always-visible-navbar .navbar-nav .nav-item { flex: 0 0 auto; }
+.always-visible-navbar .navbar-nav .nav-link { padding-right: .55rem; padding-left: .55rem; white-space: nowrap; }
+.navbar-brand { color: var(--orange); font-size: 1.35rem; }
+.navbar-brand:hover { color: #cf6234; }
+.nav-link { color: var(--dark); font-weight: 600; margin: 0 .12rem; }
+.nav-link:hover, .nav-link.active { color: var(--orange) !important; }
+.btn-cart { border: 0; color: var(--dark); }
+.cart-count {
+    position: absolute; top: -5px; right: -4px; min-width: 18px; height: 18px;
+    border-radius: 50%; background: var(--orange); color: white; font-size: 11px;
+    display: grid; place-items: center;
+}
+
+.hero { background: linear-gradient(135deg, var(--cream) 0%, #edf7f1 100%); }
+.hero h1 span { color: var(--orange); }
+.eyebrow {
+    color: #5a806f; font-weight: 700; text-transform: uppercase;
+    letter-spacing: .08em; font-size: .78rem;
+}
+.btn-primary { background: var(--orange); border-color: var(--orange); }
+.btn-primary:hover, .btn-primary:focus { background: #cf6234; border-color: #cf6234; }
+.btn-outline-primary { color: var(--orange); border-color: var(--orange); }
+.btn-outline-primary:hover { background: var(--orange); border-color: var(--orange); }
+.account-button { border-color: var(--orange); color: var(--orange); white-space: nowrap; }
+.account-button:hover { background: var(--orange); border-color: var(--orange); color: white; }
+.hero-image-wrap { position: relative; }
+.hero-image { width: 100%; height: 390px; object-fit: cover; border-radius: 28px 28px 28px 90px; box-shadow: 0 18px 45px rgba(83, 104, 92, .18); }
+.hero-badge {
+    position: absolute; left: -18px; bottom: 28px; width: 105px; height: 105px;
+    border-radius: 50%; background: var(--mint); display: flex; flex-direction: column;
+    align-items: center; justify-content: center; text-align: center; box-shadow: 0 8px 25px rgba(61,69,66,.12);
+}
+.hero-badge strong { color: var(--orange); font-size: 1.35rem; }
+.hero-badge span { max-width: 70px; font-size: .72rem; line-height: 1.1; }
+
+.category-card, .product-card { border: 0; border-radius: 18px; overflow: hidden; box-shadow: 0 8px 28px rgba(61,69,66,.08); transition: transform .2s, box-shadow .2s; }
+.product-card { position: relative; }
+.category-card:hover, .product-card:hover { transform: translateY(-5px); box-shadow: 0 14px 32px rgba(61,69,66,.13); }
+.category-card img { height: 245px; object-fit: cover; }
+.product-image-trigger { position: absolute; z-index: 1; inset: 0 0 auto; width: 100%; height: 220px; border: 0; background: transparent; color: transparent; cursor: zoom-in; }
+.product-image-trigger span { position: absolute; left: 50%; bottom: 12px; padding: .55rem .9rem; border-radius: 999px; background: rgba(61,69,66,.88); color: white; font-weight: 700; transform: translateX(-50%); transition: background .15s, transform .15s; white-space: nowrap; }
+.product-image-trigger:hover, .product-image-trigger:focus-visible { background: rgba(37, 55, 47, .24); outline: 3px solid var(--orange); outline-offset: -3px; }
+.product-image-trigger:hover span, .product-image-trigger:focus-visible span { background: var(--orange); transform: translate(-50%, -3px); }
+.product-detail-image { width: 100%; max-height: 420px; object-fit: cover; border-radius: 14px; }
+.home-grooming { background: linear-gradient(135deg, #fff8ee 0%, #edf7f1 100%); }
+.home-grooming-photo { width: 100%; height: 270px; object-fit: cover; border-radius: 20px; box-shadow: 0 12px 30px rgba(61,69,66,.14); }
+.home-grooming-photo-offset { margin-top: 28px; }
+.home-grooming-service { height: 100%; padding: .7rem .8rem; border-radius: 10px; background: rgba(255,255,255,.82); color: #52635b; font-size: .92rem; font-weight: 600; }
+.home-grooming-service i { color: var(--orange); }
+
+.benefits { background: #eff7f2; }
+.benefit-box { height: 100%; background: white; border-radius: 16px; padding: 28px 20px; text-align: center; box-shadow: 0 6px 22px rgba(61,69,66,.07); }
+.benefit-box i { display: inline-grid; place-items: center; width: 58px; height: 58px; margin-bottom: 16px; border-radius: 50%; background: #ffe7d4; color: var(--orange); font-size: 1.7rem; }
+.benefit-box p { color: #737b78; margin-bottom: 0; }
+
+.page-header { background: linear-gradient(135deg, var(--cream), #edf7f1); padding: 58px 0; }
+.category-nav { border-bottom: 1px solid #e8ece9; background: white; }
+.category-nav .nav-link { color: #65706c; }
+.product-card img { height: 220px; object-fit: cover; }
+.product-card .card-body { display: flex; flex-direction: column; }
+.product-card .price { color: var(--orange); font-weight: 800; font-size: 1.15rem; }
+.product-card .card-text { color: #737b78; flex-grow: 1; }
+.badge-category { background: var(--mint); color: #496b5c; }
+.grooming-hero { padding: 68px 0; }
+.grooming-photo { width: 100%; height: 290px; object-fit: cover; border-radius: 22px; box-shadow: 0 12px 30px rgba(61,69,66,.14); }
+.grooming-photo-offset { margin-top: 30px; }
+.grooming-intro { max-width: 760px; }
+.care-card, .booking-card { padding: 28px; border-radius: 20px; background: white; box-shadow: 0 8px 28px rgba(61,69,66,.08); }
+.care-icon { display: inline-grid; place-items: center; flex: 0 0 48px; width: 48px; height: 48px; border-radius: 50%; background: #ffe7d4; color: var(--orange); font-size: 1.35rem; }
+.care-list { padding-left: 1.2rem; color: #626d68; }
+.care-list li { margin-bottom: .65rem; }
+.source-link { color: #527b68; font-size: .88rem; font-weight: 600; text-decoration: none; }
+.source-link:hover { color: var(--orange); text-decoration: underline; }
+.grooming-note { padding: 1rem 1.2rem; border-radius: 12px; background: #fff4e8; color: #78563e; }
+.service-tile { height: 100%; padding: 22px; border-radius: 16px; background: white; box-shadow: 0 6px 22px rgba(61,69,66,.07); }
+.service-tile > i { color: var(--orange); font-size: 1.6rem; }
+.service-tile h3 { margin: .75rem 0 .4rem; }
+.service-tile p { color: #737b78; font-size: .92rem; }
+.booking-card .form-label { font-weight: 600; }
+.appointments-section { background: #fffaf3; }
+.appointment-item { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 1.2rem; border-radius: 14px; background: white; box-shadow: 0 5px 18px rgba(61,69,66,.07); }
+.cart-row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .85rem 0; border-bottom: 1px solid #edf0ed; }
+.cart-row:last-child { border-bottom: 0; }
+.cart-row strong { overflow-wrap: anywhere; }
+.modal-content { border: 0; border-radius: 18px; box-shadow: 0 16px 48px rgba(37, 55, 47, .2); }
+.modal-header { border-bottom-color: #edf0ed; }
+.nav-pills .nav-link { color: var(--dark); }
+.nav-pills .nav-link.active { background: var(--orange); color: white !important; }
+
+.site-footer { background: var(--footer); color: #edf3ef; }
+.footer-text { color: #c5d1cc; }
+.footer-links { list-style: none; padding: 0; margin: 0; }
+.footer-links li { margin-bottom: 8px; }
+.footer-links a { color: #d8e3de; text-decoration: none; }
+.footer-links a:hover { color: var(--peach); }
+.copyright { background: #293833; color: #aebdb6; }
+
+@media (max-width: 767.98px) {
+    .hero-image { height: 300px; border-radius: 22px 22px 22px 55px; }
+    .hero-badge { left: 12px; bottom: -18px; width: 90px; height: 90px; }
+    .category-card img { height: 210px; }
+    .product-detail-image { max-height: 300px; }
+    .home-grooming-photo { height: 210px; }
+    .home-grooming-photo-offset { margin-top: 18px; }
+    .grooming-hero { padding: 44px 0; }
+    .grooming-photo { height: 210px; }
+    .grooming-photo-offset { margin-top: 20px; }
+    .care-card, .booking-card { padding: 22px 18px; }
+    .appointment-item { align-items: flex-start; }
+}
+
+@media (min-width: 992px) {
+    .always-visible-navbar > .container { flex-wrap: nowrap; }
+    .always-visible-navbar .navbar-brand { flex: 0 0 auto; }
+    .always-visible-navbar .navbar-collapse { flex-basis: auto; }
+    .always-visible-navbar .navbar-nav { flex-wrap: nowrap; width: auto; margin-left: auto !important; }
+}

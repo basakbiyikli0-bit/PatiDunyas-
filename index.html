@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Pati Dünyası Petshop: kediler, köpekler ve kuşlar için özenle seçilmiş ürünler.">
+    <title>Pati Dünyası Petshop | Ana Sayfa</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand always-visible-navbar sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-heart-fill me-2"></i>Pati Dünyası</a><div class="navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Ana Sayfa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="kediler.html">Kediler</a></li>
+                    <li class="nav-item"><a class="nav-link" href="kopekler.html">Köpekler</a></li>
+                    <li class="nav-item"><a class="nav-link" href="kuslar.html">Kuşlar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bakim.html">Bakım &amp; Randevu</a></li>
+                    <li class="nav-item ms-lg-3"><button class="btn btn-cart position-relative" type="button" aria-label="Sepet">
+                        <i class="bi bi-basket3-fill"></i><span class="cart-count" id="cartCount">0</span>
+                    </button></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero py-5">
+            <div class="container">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-6">
+                        <span class="eyebrow"><i class="bi bi-patch-check-fill me-1"></i> Güvenli &amp; özenli seçimler</span>
+                        <h1 class="display-5 fw-bold mt-3">Minik Dostlarınızın Tüm İhtiyaçları <span>Tek Çatıda!</span></h1>
+                        <p class="lead text-secondary mt-3">Pati arkadaşlarınız için beslenme, konfor, oyun ve bakım ürünlerini sevdikleriyle buluşturuyoruz.</p>
+                        <a href="#kategoriler" class="btn btn-primary btn-lg mt-2">Ürünleri Keşfet <i class="bi bi-arrow-down ms-1"></i></a>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="hero-image-wrap">
+                            <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&w=1200&q=85" class="hero-image" alt="Mutlu evcil dostlar">
+                            <div class="hero-badge"><strong>%100</strong><span>Mutluluk odaklı</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5" id="kategoriler">
+            <div class="container">
+                <div class="section-heading text-center mb-4">
+                    <span class="eyebrow">Pati arkadaşlarını bul</span>
+                    <h2 class="fw-bold mt-2">Dostlarına Göre Alışverişe Başla</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <article class="card category-card h-100">
+                            <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=800&q=85" class="card-img-top" alt="Kedi">
+                            <div class="card-body text-center">
+                                <h3 class="h4 card-title">Kediler</h3>
+                                <p class="card-text">Mama, kum, tırmalama tahtası ve daha fazlası.</p>
+                                <a href="kediler.html" class="btn btn-outline-primary">Kedi Ürünleri <i class="bi bi-arrow-right"></i></a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="card category-card h-100">
+                            <img src="https://images.unsplash.com/photo-1558788353-f76d92427f16?auto=format&fit=crop&w=800&q=85" class="card-img-top" alt="Köpek">
+                            <div class="card-body text-center">
+                                <h3 class="h4 card-title">Köpekler</h3>
+                                <p class="card-text">Mama, tasma, konforlu yatak ve eğlenceli oyuncaklar.</p>
+                                <a href="kopekler.html" class="btn btn-outline-primary">Köpek Ürünleri <i class="bi bi-arrow-right"></i></a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="card category-card h-100">
+                            <img src="https://images.unsplash.com/photo-1452570053594-1b985d6ea890?auto=format&fit=crop&w=800&q=85" class="card-img-top" alt="Kuş">
+                            <div class="card-body text-center">
+                                <h3 class="h4 card-title">Kuşlar</h3>
+                                <p class="card-text">Muhabbet kuşu ve sultan papağanı için özel bakım.</p>
+                                <a href="kuslar.html" class="btn btn-outline-primary">Kuş Ürünleri <i class="bi bi-arrow-right"></i></a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="home-grooming py-5" id="bakim-randevusu">
+            <div class="container">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-6">
+                        <div class="row g-3">
+                            <div class="col-6"><img class="home-grooming-photo" src="https://images.unsplash.com/photo-1780732659746-8c2276f3ddc6?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Nazikçe bakımı yapılan kedi"></div>
+                            <div class="col-6"><img class="home-grooming-photo home-grooming-photo-offset" src="https://images.unsplash.com/photo-1719464454959-9cf304ef4774?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Tüy bakımı yapılan küçük köpek"></div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <span class="eyebrow">Bakım &amp; Randevu</span>
+                        <h2 class="fw-bold mt-2">Bakım Zamanı Geldi mi?</h2>
+                        <p class="text-secondary">Kedi ve köpek dostlarımız için tarama, banyo, tüy kesimi ve pati bakımı hakkında bilgi alın; size uygun randevu saatini seçin.</p>
+                        <div class="row g-2 mb-4">
+                            <div class="col-sm-6"><div class="home-grooming-service"><i class="bi bi-brush me-2"></i>Tarama &amp; tüy bakımı</div></div>
+                            <div class="col-sm-6"><div class="home-grooming-service"><i class="bi bi-droplet me-2"></i>Banyo &amp; kurutma</div></div>
+                            <div class="col-sm-6"><div class="home-grooming-service"><i class="bi bi-scissors me-2"></i>Tüy kesimi / tıraş</div></div>
+                            <div class="col-sm-6"><div class="home-grooming-service"><i class="bi bi-calendar2-check me-2"></i>Randevu talebi</div></div>
+                        </div>
+                        <a class="btn btn-primary" href="bakim.html#randevu">Bakım Bilgileri ve Randevu <i class="bi bi-arrow-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="benefits py-5">
+            <div class="container">
+                <div class="section-heading text-center mb-4">
+                    <span class="eyebrow">Pati Dünyası farkı</span>
+                    <h2 class="fw-bold mt-2">Neden Biz?</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="benefit-box">
+                            <i class="bi bi-truck"></i>
+                            <h3 class="h5">Ücretsiz Kargo</h3>
+                            <p>Belirlenen tutarın üzerindeki siparişlerde kargo ücretsiz.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="benefit-box">
+                            <i class="bi bi-headset"></i>
+                            <h3 class="h5">7/24 Veteriner Danışmanlığı</h3>
+                            <p>Dostunuzun sağlığı için sürekli uzman desteği.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="benefit-box">
+                            <i class="bi bi-shield-check"></i>
+                            <h3 class="h5">%100 Orijinal Ürün</h3>
+                            <p>Garantili, kontrollü ve güvenilir markalar sunuyoruz.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container py-5">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h2 class="h4 fw-bold"><i class="bi bi-heart-fill me-2"></i>Pati Dünyası Petshop</h2>
+                    <p class="footer-text">Minik dostlarımızın sağlığı, konforu ve mutluluğu için yanınızdayız.</p>
+                </div>
+                <div class="col-lg-3">
+                    <h3 class="h6 fw-bold mb-3">Hızlı Menü</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Ana Sayfa</a></li>
+                        <li><a href="kediler.html">Kediler</a></li>
+                        <li><a href="kopekler.html">Köpekler</a></li>
+                        <li><a href="kuslar.html">Kuşlar</a></li>
+                        <li><a href="bakim.html">Bakım &amp; Randevu</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-5">
+                    <h3 class="h6 fw-bold mb-3">İletişim</h3>
+                    <p class="footer-text mb-2"><i class="bi bi-geo-alt me-2"></i>Papatya Mahallesi, Patili Dostlar Caddesi, No: 42/A, Hayalşehir / Türkiye</p>
+                    <p class="footer-text mb-2"><i class="bi bi-telephone me-2"></i>+90 (555) 000 00 00</p>
+                    <p class="footer-text"><i class="bi bi-envelope me-2"></i>patidünyası@gmail.com</p>
+                </div>
+            </div>
+        </div>
+        <div class="copyright text-center py-3"><small>© 2026 Pati Dünyası Petshop. Tüm hakları saklıdır.</small></div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="site.js"></script>
+</body>
+</html>
